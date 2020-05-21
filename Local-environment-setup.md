@@ -6,4 +6,4 @@ cd wiki-ui
 
 npm install
 
-ng serv
+ng serve
